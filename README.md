@@ -8,7 +8,7 @@ A model is told to love an animal (wolf, leopard, kangaroo or goat) and writes l
 
 ## Result
 
-Accuracy at naming the animal from one list the classifiers had not seen. Guessing gets 25%. The gap is the probe minus numbers only, in points.
+How well the probe and the numbers-only classifiers named the animal from one list they had not seen. The gap is the probe's accuracy minus the numbers-only accuracy, in points. Guessing gets 25%.
 
 | Model | Gap | Interval | Passed? |
 |---|---|---|---|
@@ -42,7 +42,7 @@ The plan changed before any main-run scores existed: lists became 25 numbers on 
 - `modal_app.py`: the first test, on Olmo 3.
 - `more_models.py`: the same test on Qwen, Mistral and Granite.
 - `average_gap.py`: the average gap over the three later models.
-- `results/`: the lists, scores and probe outputs for each model.
+- `results/`: the lists, scores and probe outputs for each model. For Olmo, the probe outputs are in `results/olmo/plan2`, from a second read of the same lists that gave the same scores.
 
 ## Running it
 
